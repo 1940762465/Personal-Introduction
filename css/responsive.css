@@ -1,0 +1,61 @@
+/* ============ 响应式布局 ============ */
+
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    display: none;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-link {
+    padding: 14px 24px;
+    border-top: 1px solid var(--border-light);
+  }
+  .nav-link.active::after {
+    display: none;
+  }
+  .nav-toggle {
+    display: flex;
+  }
+
+  .hero {
+    padding: 120px 20px 80px;
+  }
+  .hero-name {
+    font-size: 2.6rem;
+  }
+  .hero-title {
+    font-size: 1.15rem;
+  }
+
+  .section {
+    padding: 56px 20px;
+  }
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .timeline-date {
+    margin-left: 0;
+    width: 100%;
+  }
+  .timeline-card {
+    padding: 22px 20px;
+  }
+
+  .research-grid,
+  .demo-grid,
+  .skills-grid,
+  .honors-grid {
+    grid-template-columns: 1fr;
+  }
+}
